@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+gui/configuracion.json
+exports/
+build/
+*.hex
+*.elf
+*.o
+.env
+.env.*
